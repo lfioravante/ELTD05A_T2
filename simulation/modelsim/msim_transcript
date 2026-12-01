@@ -109,3 +109,5 @@
 # ** Note: $stop    : /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc_TB.v(207)
 #    Time: 200090 ns  Iteration: 2  Instance: /risc_TB
 # Break in Module risc_TB at /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc_TB.v line 207
+# End time: 01:30:11 on Nov 27,2026, Elapsed time: 0:22:00
+# Errors: 0, Warnings: 8

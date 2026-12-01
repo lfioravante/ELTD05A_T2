@@ -1,0 +1,18 @@
+# Artefatos de compilação do Quartus
+db/
+incremental_db/
+greybox_tmp/
+.qsys_edit/
+output_files/
+
+# Artefatos temporários e bibliotecas do ModelSim
+work/
+Multiplicador/work/
+simulation/modelsim/gate_work/
+*.wlf
+wlft*
+tcl_stacktrace.txt
+
+# Arquivos de backup
+*.bak
+*.bak*
