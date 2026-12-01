@@ -404,7 +404,11 @@
 					"strict" : false
 				},
 				{
-					"name" : "Prog_BUS_READ[0]",
+					"name" : "Prog_BUS_READ[31]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[26]",
 					"strict" : false
 				},
 				{
@@ -416,10 +420,6 @@
 					"strict" : false
 				},
 				{
-					"name" : "Prog_BUS_READ[31]",
-					"strict" : false
-				},
-				{
 					"name" : "Prog_BUS_READ[29]",
 					"strict" : false
 				},
@@ -428,7 +428,35 @@
 					"strict" : false
 				},
 				{
-					"name" : "Prog_BUS_READ[26]",
+					"name" : "Prog_BUS_READ[17]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[16]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[18]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[19]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[20]",
+					"strict" : false
+				},
+				{
+					"name" : "Data_BUS_READ[0]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[5]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[0]",
 					"strict" : false
 				},
 				{
@@ -448,75 +476,11 @@
 					"strict" : false
 				},
 				{
-					"name" : "Prog_BUS_READ[5]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[6]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[7]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[8]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[9]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[10]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[11]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[12]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[13]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[14]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[15]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[16]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[17]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[18]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[19]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[20]",
+					"name" : "Prog_BUS_READ[22]",
 					"strict" : false
 				},
 				{
 					"name" : "Prog_BUS_READ[21]",
-					"strict" : false
-				},
-				{
-					"name" : "Prog_BUS_READ[22]",
 					"strict" : false
 				},
 				{
@@ -529,10 +493,6 @@
 				},
 				{
 					"name" : "Prog_BUS_READ[25]",
-					"strict" : false
-				},
-				{
-					"name" : "Data_BUS_READ[0]",
 					"strict" : false
 				},
 				{
@@ -657,6 +617,46 @@
 				},
 				{
 					"name" : "Data_BUS_READ[31]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[6]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[7]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[8]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[9]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[10]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[11]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[12]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[13]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[14]",
+					"strict" : false
+				},
+				{
+					"name" : "Prog_BUS_READ[15]",
 					"strict" : false
 				}
 			]

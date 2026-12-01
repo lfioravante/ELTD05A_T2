@@ -1,10 +1,10 @@
-Analysis & Synthesis Status : Successful - Fri Nov 27 00:23:17 2026
+Analysis & Synthesis Status : Successful - Tue Dec  1 16:51:03 2026
 Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 Revision Name : risc
 Top-level Entity Name : risc
 Family : Cyclone IV GX
-Total logic elements : 3,074
-    Total combinational functions : 1,969
+Total logic elements : 3,138
+    Total combinational functions : 2,033
     Dedicated logic registers : 1,338
 Total registers : 1338
 Total pins : 165

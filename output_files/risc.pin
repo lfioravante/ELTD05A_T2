@@ -95,14 +95,14 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : A18       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : A19       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : A20       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : A21       :        :                   :         : 7         :                
-Data_BUS_READ[11]            : A22       : input  : 2.5 V             :         : 7         : N              
-Data_BUS_READ[10]            : A23       : input  : 2.5 V             :         : 7         : N              
-Data_BUS_READ[6]             : A24       : input  : 2.5 V             :         : 7         : N              
-Data_BUS_READ[31]            : A25       : input  : 2.5 V             :         : 7         : N              
-Data_BUS_READ[24]            : A26       : input  : 2.5 V             :         : 7         : N              
-ADDR[7]                      : A27       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : A28       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : A29       :        :                   :         : 7         :                
+Prog_BUS_READ[26]            : A22       : input  : 2.5 V             :         : 7         : N              
+ADDR[18]                     : A23       : output : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : A24       :        :                   :         : 7         :                
+Data_BUS_WRITE[13]           : A25       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[5]            : A26       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[31]           : A27       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[2]            : A28       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[7]            : A29       : output : 2.5 V             :         : 7         : N              
 GXB_GND*                     : AA1       :        :                   :         : QL0       :                
 GXB_GND*                     : AA2       :        :                   :         : QL0       :                
 GND                          : AA3       : gnd    :                   :         :           :                
@@ -124,15 +124,15 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AA18      :        :                   :      
 GND                          : AA19      : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AA20      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AA21      :        :                   :         : 4         :                
-Prog_BUS_READ[8]             : AA22      : input  : 2.5 V             :         : 5         : N              
+ADDR_Prog[31]                : AA22      : output : 2.5 V             :         : 5         : N              
 VCCIO5                       : AA23      : power  :                   : 2.5V    : 5         :                
 VCCIO5                       : AA24      : power  :                   : 2.5V    : 5         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AA25      :        :                   :         : 5         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AA26      :        :                   :         : 5         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AA27      :        :                   :         : 5         :                
-ADDR_Prog[22]                : AA28      : output : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[14]            : AA29      : input  : 2.5 V             :         : 5         : N              
-ADDR_Prog[19]                : AA30      : output : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[8]             : AA26      : input  : 2.5 V             :         : 5         : N              
+ADDR[29]                     : AA27      : output : 2.5 V             :         : 5         : N              
+ADDR_Prog[17]                : AA28      : output : 2.5 V             :         : 5         : N              
+ADDR[19]                     : AA29      : output : 2.5 V             :         : 5         : N              
+Data_BUS_WRITE[1]            : AA30      : output : 2.5 V             :         : 5         : N              
 GND                          : AB1       : gnd    :                   :         :           :                
 GND                          : AB2       : gnd    :                   :         :           :                
 GXB_NC                       : AB3       :        :                   :         : QL0       :                
@@ -153,16 +153,16 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AB17      :        :                   :      
 VCCIO4                       : AB18      : power  :                   : 2.5V    : 4         :                
 VCCIO4                       : AB19      : power  :                   : 2.5V    : 4         :                
 VCCIO4                       : AB20      : power  :                   : 2.5V    : 4         :                
-ADDR_Prog[14]                : AB21      : output : 2.5 V             :         : 4         : N              
-ADDR_Prog[30]                : AB22      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB21      :        :                   :         : 4         :                
+Prog_BUS_READ[20]            : AB22      : input  : 2.5 V             :         : 4         : N              
 VCCD_PLL                     : AB23      : power  :                   : 1.2V    :           :                
 VCCA                         : AB24      : power  :                   : 2.5V    :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AB25      :        :                   :         : 5         :                
-Prog_BUS_READ[0]             : AB26      : input  : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB26      :        :                   :         : 5         :                
 Prog_BUS_READ[25]            : AB27      : input  : 2.5 V             :         : 5         : N              
-ADDR_Prog[27]                : AB28      : output : 2.5 V             :         : 5         : N              
-ADDR_Prog[17]                : AB29      : output : 2.5 V             :         : 5         : N              
-Data_BUS_WRITE[3]            : AB30      : output : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[29]            : AB28      : input  : 2.5 V             :         : 5         : N              
+ADDR_Prog[15]                : AB29      : output : 2.5 V             :         : 5         : N              
+ADDR[16]                     : AB30      : output : 2.5 V             :         : 5         : N              
 GXB_GND*                     : AC1       :        :                   :         : QL0       :                
 GXB_GND*                     : AC2       :        :                   :         : QL0       :                
 GND                          : AC3       : gnd    :                   :         :           :                
@@ -187,12 +187,12 @@ VCCIO4                       : AC21      : power  :                   : 2.5V    
 VCCIO4                       : AC22      : power  :                   : 2.5V    : 4         :                
 GND                          : AC23      : gnd    :                   :         :           :                
 GND                          : AC24      : gnd    :                   :         :           :                
-Prog_BUS_READ[28]            : AC25      : input  : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC25      :        :                   :         : 5         :                
 GND                          : AC26      : gnd    :                   :         :           :                
-Data_BUS_WRITE[15]           : AC27      : output : 2.5 V             :         : 5         : N              
-Data_BUS_WRITE[9]            : AC28      : output : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[18]            : AC27      : input  : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[13]            : AC28      : input  : 2.5 V             :         : 5         : N              
 GND                          : AC29      : gnd    :                   :         :           :                
-Prog_BUS_READ[10]            : AC30      : input  : 2.5 V             :         : 5         : N              
+ADDR[24]                     : AC30      : output : 2.5 V             :         : 5         : N              
 GND                          : AD1       : gnd    :                   :         :           :                
 GND                          : AD2       : gnd    :                   :         :           :                
 VCCA_GXB                     : AD3       : power  :                   : 2.5V    :           :                
@@ -214,15 +214,15 @@ VCCIO4                       : AD18      : power  :                   : 2.5V    
 VCCIO4                       : AD19      : power  :                   : 2.5V    : 4         :                
 VCCIO4                       : AD20      : power  :                   : 2.5V    : 4         :                
 VCCIO4                       : AD21      : power  :                   : 2.5V    : 4         :                
-Data_BUS_WRITE[8]            : AD22      : output : 2.5 V             :         : 4         : N              
-Prog_BUS_READ[13]            : AD23      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD22      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD23      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AD24      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AD25      :        :                   :         : 5         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AD26      :        :                   :         : 5         :                
-Prog_BUS_READ[6]             : AD27      : input  : 2.5 V             :         : 5         : N              
-ADDR[24]                     : AD28      : output : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[21]            : AD29      : input  : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[3]             : AD30      : input  : 2.5 V             :         : 5         : N              
+ADDR[28]                     : AD26      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD27      :        :                   :         : 5         :                
+ADDR[23]                     : AD28      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD29      :        :                   :         : 5         :                
+Data_BUS_READ[25]            : AD30      : input  : 2.5 V             :         : 5         : N              
 RREF                         : AE1       :        :                   :         :           :                
 GND                          : AE2       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE3       :        :                   :         : 3         :                
@@ -230,7 +230,7 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AE4       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE5       :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE6       :        :                   :         : 3         :                
 ~ALTERA_NCEO~ / RESERVED_OUTPUT_OPEN_DRAIN : AE7       : output : 2.5 V             :         : 3         : N              
-RST                          : AE8       : input  : 2.5 V             :         : 3         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE8       :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE9       :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE10      :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE11      :        :                   :         : 3         :                
@@ -241,25 +241,25 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AE15      :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE16      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE17      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE18      :        :                   :         : 4         :                
-Data_BUS_READ[25]            : AE19      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE19      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE20      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE21      :        :                   :         : 4         :                
-ADDR_Prog[31]                : AE22      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE22      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE23      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE24      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AE25      :        :                   :         : 5         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AE26      :        :                   :         : 5         :                
-Data_BUS_WRITE[14]           : AE27      : output : 2.5 V             :         : 5         : N              
-Data_BUS_READ[16]            : AE28      : input  : 2.5 V             :         : 5         : N              
-ADDR_Prog[10]                : AE29      : output : 2.5 V             :         : 5         : N              
-Data_BUS_READ[22]            : AE30      : input  : 2.5 V             :         : 5         : N              
+ADDR[31]                     : AE26      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE27      :        :                   :         : 5         :                
+ADDR_Prog[21]                : AE28      : output : 2.5 V             :         : 5         : N              
+Data_BUS_WRITE[12]           : AE29      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE30      :        :                   :         : 5         :                
 GND                          : AF1       : gnd    :                   :         :           :                
 GND                          : AF2       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF3       :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF4       :        :                   :         : 3         :                
 GND                          : AF5       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF6       :        :                   :         : 3         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AF7       :        :                   :         : 3         :                
+RST                          : AF7       : input  : 2.5 V             :         : 3         : N              
 GND                          : AF8       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF9       :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF10      :        :                   :         : 3         :                
@@ -273,16 +273,16 @@ GND                          : AF17      : gnd    :                   :         
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF18      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF19      :        :                   :         : 4         :                
 GND                          : AF20      : gnd    :                   :         :           :                
-ADDR_Prog[1]                 : AF21      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF21      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF22      :        :                   :         : 4         :                
 GND                          : AF23      : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF24      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AF25      :        :                   :         : 4         :                
 GND                          : AF26      : gnd    :                   :         :           :                
-ADDR[23]                     : AF27      : output : 2.5 V             :         : 5         : N              
-Data_BUS_WRITE[20]           : AF28      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF27      :        :                   :         : 5         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF28      :        :                   :         : 5         :                
 GND                          : AF29      : gnd    :                   :         :           :                
-ADDR_Prog[12]                : AF30      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF30      :        :                   :         : 5         :                
 NC                           : AG1       :        :                   :         :           :                
 GND                          : AG2       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG3       :        :                   :         : 3         :                
@@ -305,13 +305,13 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AG19      :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG20      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG21      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG22      :        :                   :         : 4         :                
-Prog_BUS_READ[30]            : AG23      : input  : 2.5 V             :         : 4         : N              
+Prog_BUS_READ[12]            : AG23      : input  : 2.5 V             :         : 4         : N              
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG24      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG25      :        :                   :         : 4         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AG26      :        :                   :         : 4         :                
+ADDR_Prog[19]                : AG26      : output : 2.5 V             :         : 4         : N              
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG27      :        :                   :         : 4         :                
-Prog_BUS_READ[23]            : AG28      : input  : 2.5 V             :         : 4         : N              
-Data_BUS_READ[19]            : AG29      : input  : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AG28      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AG29      :        :                   :         : 5         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AG30      :        :                   :         : 5         :                
 NC                           : AH1       :        :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AH2       :        :                   :         : 3         :                
@@ -332,17 +332,17 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AH16      :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : AH17      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AH18      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AH19      :        :                   :         : 4         :                
-Data_BUS_READ[8]             : AH20      : input  : 2.5 V             :         : 4         : N              
-Data_BUS_READ[5]             : AH21      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH20      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH21      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AH22      :        :                   :         : 4         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AH23      :        :                   :         : 4         :                
-Prog_BUS_READ[29]            : AH24      : input  : 2.5 V             :         : 4         : N              
-ADDR_Prog[4]                 : AH25      : output : 2.5 V             :         : 4         : N              
-Data_BUS_WRITE[31]           : AH26      : output : 2.5 V             :         : 4         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : AH27      :        :                   :         : 4         :                
+ADDR[15]                     : AH23      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH24      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH25      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH26      :        :                   :         : 4         :                
+Prog_BUS_READ[11]            : AH27      : input  : 2.5 V             :         : 4         : N              
 RESERVED_INPUT_WITH_WEAK_PULLUP : AH28      :        :                   :         : 4         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : AH29      :        :                   :         : 5         :                
-Data_BUS_READ[18]            : AH30      : input  : 2.5 V             :         : 5         : N              
+ADDR_Prog[12]                : AH29      : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AH30      :        :                   :         : 5         :                
 nSTATUS                      : AJ1       :        :                   :         : 3         :                
 GND                          : AJ2       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AJ3       :        :                   :         : 3         :                
@@ -363,16 +363,16 @@ GND                          : AJ17      : gnd    :                   :         
 RESERVED_INPUT_WITH_WEAK_PULLUP : AJ18      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AJ19      :        :                   :         : 4         :                
 GND                          : AJ20      : gnd    :                   :         :           :                
-Data_BUS_WRITE[23]           : AJ21      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AJ21      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AJ22      :        :                   :         : 4         :                
 GND                          : AJ23      : gnd    :                   :         :           :                
-Data_BUS_READ[7]             : AJ24      : input  : 2.5 V             :         : 4         : N              
-Data_BUS_READ[27]            : AJ25      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AJ24      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AJ25      :        :                   :         : 4         :                
 GND                          : AJ26      : gnd    :                   :         :           :                
-ADDR_Prog[21]                : AJ27      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AJ27      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AJ28      :        :                   :         : 4         :                
 GND                          : AJ29      : gnd    :                   :         :           :                
-Prog_BUS_READ[12]            : AJ30      : input  : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AJ30      :        :                   :         : 5         :                
 NC                           : AK2       :        :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK3       :        :                   :         : 3         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK4       :        :                   :         : 3         :                
@@ -394,13 +394,13 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : AK19      :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK20      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK21      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK22      :        :                   :         : 4         :                
-Data_BUS_READ[3]             : AK23      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AK23      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK24      :        :                   :         : 4         :                
-Prog_BUS_READ[24]            : AK25      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AK25      :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : AK26      :        :                   :         : 4         :                
-Data_BUS_WRITE[19]           : AK27      : output : 2.5 V             :         : 4         : N              
-ADDR[15]                     : AK28      : output : 2.5 V             :         : 4         : N              
-Prog_BUS_READ[15]            : AK29      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AK27      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AK28      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AK29      :        :                   :         : 4         :                
 nCONFIG                      : B1        :        :                   :         : 9         :                
 GND                          : B2        : gnd    :                   :         :           :                
 ~ALTERA_DCLK~                : B3        : output : 2.5 V             :         : 9         : N              
@@ -419,18 +419,18 @@ GND+                         : B15       :        :                   :         
 RESERVED_INPUT_WITH_WEAK_PULLUP : B16       :        :                   :         : 7         :                
 GND                          : B17       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : B18       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : B19       :        :                   :         : 7         :                
+ADDR[5]                      : B19       : output : 2.5 V             :         : 7         : N              
 GND                          : B20       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : B21       :        :                   :         : 7         :                
-Data_BUS_READ[26]            : B22       : input  : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : B22       :        :                   :         : 7         :                
 GND                          : B23       : gnd    :                   :         :           :                
-Data_BUS_WRITE[21]           : B24       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : B25       :        :                   :         : 7         :                
+ADDR[10]                     : B24       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[28]           : B25       : output : 2.5 V             :         : 7         : N              
 GND                          : B26       : gnd    :                   :         :           :                
-ADDR_Prog[28]                : B27       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : B28       :        :                   :         : 7         :                
+Data_BUS_READ[1]             : B27       : input  : 2.5 V             :         : 7         : N              
+ADDR[17]                     : B28       : output : 2.5 V             :         : 7         : N              
 GND                          : B29       : gnd    :                   :         :           :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : B30       :        :                   :         : 7         :                
+Data_BUS_WRITE[3]            : B30       : output : 2.5 V             :         : 7         : N              
 nCE                          : C1        :        :                   :         : 9         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : C2        :        :                   :         : 8         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : C3        :        :                   :         : 8         :                
@@ -450,17 +450,17 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : C16       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : C17       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : C18       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : C19       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : C20       :        :                   :         : 7         :                
-ADDR[0]                      : C21       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[30]           : C20       : output : 2.5 V             :         : 7         : N              
+ADDR[12]                     : C21       : output : 2.5 V             :         : 7         : N              
 RESERVED_INPUT_WITH_WEAK_PULLUP : C22       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : C23       :        :                   :         : 7         :                
-Data_BUS_READ[20]            : C24       : input  : 2.5 V             :         : 7         : N              
-Data_BUS_READ[29]            : C25       : input  : 2.5 V             :         : 7         : N              
-ADDR[2]                      : C26       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : C27       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : C28       :        :                   :         : 7         :                
-Data_BUS_READ[30]            : C29       : input  : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[16]           : C30       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[15]            : C23       : input  : 2.5 V             :         : 7         : N              
+Prog_BUS_READ[28]            : C24       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[17]           : C25       : output : 2.5 V             :         : 7         : N              
+Data_BUS_READ[29]            : C26       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_READ[13]            : C27       : input  : 2.5 V             :         : 7         : N              
+Prog_BUS_READ[31]            : C28       : input  : 2.5 V             :         : 7         : N              
+WE                           : C29       : output : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[23]           : C30       : output : 2.5 V             :         : 6         : N              
 RESERVED_INPUT_WITH_WEAK_PULLUP : D1        :        :                   :         : 8         :                
 GND                          : D2        : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : D3        :        :                   :         : 8         :                
@@ -481,16 +481,16 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : D17       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : D18       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : D19       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : D20       :        :                   :         : 7         :                
-ADDR[30]                     : D21       : output : 2.5 V             :         : 7         : N              
-Data_BUS_WRITE[29]           : D22       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : D23       :        :                   :         : 7         :                
-ADDR[6]                      : D24       : output : 2.5 V             :         : 7         : N              
-WE                           : D25       : output : 2.5 V             :         : 7         : N              
-Prog_BUS_READ[20]            : D26       : input  : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : D27       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : D28       :        :                   :         : 7         :                
-Data_BUS_READ[4]             : D29       : input  : 2.5 V             :         : 6         : N              
-Data_BUS_READ[1]             : D30       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[16]           : D21       : output : 2.5 V             :         : 7         : N              
+Data_BUS_READ[14]            : D22       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[29]           : D23       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[19]           : D24       : output : 2.5 V             :         : 7         : N              
+ADDR[13]                     : D25       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[14]           : D26       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[15]           : D27       : output : 2.5 V             :         : 7         : N              
+Data_BUS_READ[24]            : D28       : input  : 2.5 V             :         : 7         : N              
+CS_P                         : D29       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[6]             : D30       : input  : 2.5 V             :         : 6         : N              
 TMS                          : E1        : input  :                   :         : 9         :                
 TDI                          : E2        : input  :                   :         : 9         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : E3        :        :                   :         : 8         :                
@@ -508,19 +508,19 @@ GND                          : E14       : gnd    :                   :         
 RESERVED_INPUT_WITH_WEAK_PULLUP : E15       :        :                   :         : 8         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : E16       :        :                   :         : 8         :                
 GND                          : E17       : gnd    :                   :         :           :                
-Data_BUS_READ[28]            : E18       : input  : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : E19       :        :                   :         : 7         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : E18       :        :                   :         : 7         :                
+Prog_BUS_READ[30]            : E19       : input  : 2.5 V             :         : 7         : N              
 GND                          : E20       : gnd    :                   :         :           :                
-Data_BUS_READ[17]            : E21       : input  : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : E22       :        :                   :         : 7         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : E21       :        :                   :         : 7         :                
+Data_BUS_READ[2]             : E22       : input  : 2.5 V             :         : 7         : N              
 GND                          : E23       : gnd    :                   :         :           :                
-Data_BUS_WRITE[7]            : E24       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : E25       :        :                   :         : 7         :                
+Data_BUS_READ[16]            : E24       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_READ[9]             : E25       : input  : 2.5 V             :         : 7         : N              
 GND                          : E26       : gnd    :                   :         :           :                
-ADDR[1]                      : E27       : output : 2.5 V             :         : 6         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : E28       :        :                   :         : 6         :                
+Data_BUS_READ[3]             : E27       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[18]           : E28       : output : 2.5 V             :         : 6         : N              
 GND                          : E29       : gnd    :                   :         :           :                
-Data_BUS_WRITE[10]           : E30       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[0]             : E30       : input  : 2.5 V             :         : 6         : N              
 TDO                          : F1        : output :                   :         : 9         :                
 TCK                          : F2        : input  :                   :         : 9         :                
 GND                          : F3        : gnd    :                   :         :           :                
@@ -539,18 +539,18 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : F15       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : F16       :        :                   :         : 8         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : F17       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : F18       :        :                   :         : 7         :                
-Data_BUS_READ[23]            : F19       : input  : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : F19       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : F20       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : F21       :        :                   :         : 7         :                
-Prog_BUS_READ[19]            : F22       : input  : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : F23       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : F24       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : F25       :        :                   :         : 7         :                
-Data_BUS_READ[14]            : F26       : input  : 2.5 V             :         : 6         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : F27       :        :                   :         : 6         :                
-Data_BUS_READ[2]             : F28       : input  : 2.5 V             :         : 6         : N              
-CS                           : F29       : output : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[1]            : F30       : output : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[11]           : F22       : output : 2.5 V             :         : 7         : N              
+Data_BUS_READ[30]            : F23       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_READ[22]            : F24       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[26]           : F25       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[9]            : F26       : output : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[20]           : F27       : output : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[22]           : F28       : output : 2.5 V             :         : 6         : N              
+ADDR[1]                      : F29       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[26]            : F30       : input  : 2.5 V             :         : 6         : N              
 GND                          : G1        : gnd    :                   :         :           :                
 GND                          : G2        : gnd    :                   :         :           :                
 GND                          : G3        : gnd    :                   :         :           :                
@@ -570,17 +570,17 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : G16       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : G17       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : G18       :        :                   :         : 7         :                
 VCCIO7                       : G19       : power  :                   : 2.5V    : 7         :                
-Data_BUS_READ[15]            : G20       : input  : 2.5 V             :         : 7         : N              
-ADDR[17]                     : G21       : output : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : G22       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : G23       :        :                   :         : 7         :                
-Prog_BUS_READ[2]             : G24       : input  : 2.5 V             :         : 7         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : G25       :        :                   :         : 7         :                
-Prog_BUS_READ[17]            : G26       : input  : 2.5 V             :         : 6         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : G27       :        :                   :         : 6         :                
-Data_BUS_WRITE[18]           : G28       : output : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[4]            : G29       : output : 2.5 V             :         : 6         : N              
-Prog_BUS_READ[5]             : G30       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[21]           : G20       : output : 2.5 V             :         : 7         : N              
+Data_BUS_READ[18]            : G21       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_READ[12]            : G22       : input  : 2.5 V             :         : 7         : N              
+ADDR_Prog[11]                : G23       : output : 2.5 V             :         : 7         : N              
+Prog_BUS_READ[27]            : G24       : input  : 2.5 V             :         : 7         : N              
+Prog_BUS_READ[2]             : G25       : input  : 2.5 V             :         : 7         : N              
+ADDR[14]                     : G26       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[10]            : G27       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_READ[8]             : G28       : input  : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[3]             : G29       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_READ[5]             : G30       : input  : 2.5 V             :         : 6         : N              
 GND                          : H1        : gnd    :                   :         :           :                
 GND                          : H2        : gnd    :                   :         :           :                
 GXB_NC                       : H3        :        :                   :         : QL1       :                
@@ -604,13 +604,13 @@ GND                          : H20       : gnd    :                   :         
 VCCIO7                       : H21       : power  :                   : 2.5V    : 7         :                
 VCCIO7                       : H22       : power  :                   : 2.5V    : 7         :                
 GND                          : H23       : gnd    :                   :         :           :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : H24       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : H25       :        :                   :         : 6         :                
+ADDR_Prog[14]                : H24       : output : 2.5 V             :         : 7         : N              
+Data_BUS_WRITE[4]            : H25       : output : 2.5 V             :         : 6         : N              
 GND                          : H26       : gnd    :                   :         :           :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : H27       :        :                   :         : 6         :                
-Data_BUS_READ[0]             : H28       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[25]           : H27       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[21]            : H28       : input  : 2.5 V             :         : 6         : N              
 GND                          : H29       : gnd    :                   :         :           :                
-ADDR[19]                     : H30       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[22]            : H30       : input  : 2.5 V             :         : 6         : N              
 GXB_GND*                     : J1        :        :                   :         : QL1       :                
 GXB_GND*                     : J2        :        :                   :         : QL1       :                
 GND                          : J3        : gnd    :                   :         :           :                
@@ -635,12 +635,12 @@ VCCIO7                       : J21       : power  :                   : 2.5V    
 VCCIO7                       : J22       : power  :                   : 2.5V    : 7         :                
 VCCD_PLL                     : J23       : power  :                   : 1.2V    :           :                
 GND                          : J24       : gnd    :                   :         :           :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : J25       :        :                   :         : 6         :                
-ADDR[10]                     : J26       : output : 2.5 V             :         : 6         : N              
-RESERVED_INPUT_WITH_WEAK_PULLUP : J27       :        :                   :         : 6         :                
-Data_BUS_WRITE[27]           : J28       : output : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[30]           : J29       : output : 2.5 V             :         : 6         : N              
-Data_BUS_READ[12]            : J30       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_READ[31]            : J25       : input  : 2.5 V             :         : 6         : N              
+ADDR[20]                     : J26       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[16]            : J27       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_READ[6]             : J28       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[0]            : J29       : output : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[24]           : J30       : output : 2.5 V             :         : 6         : N              
 GND                          : K1        : gnd    :                   :         :           :                
 GND                          : K2        : gnd    :                   :         :           :                
 GXB_NC                       : K3        :        :                   :         : QL1       :                
@@ -661,16 +661,16 @@ RESERVED_INPUT_WITH_WEAK_PULLUP : K17       :        :                   :      
 RESERVED_INPUT_WITH_WEAK_PULLUP : K18       :        :                   :         : 7         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : K19       :        :                   :         : 7         :                
 GND                          : K20       : gnd    :                   :         :           :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : K21       :        :                   :         : 7         :                
-RESERVED_INPUT_WITH_WEAK_PULLUP : K22       :        :                   :         : 7         :                
+Data_BUS_READ[19]            : K21       : input  : 2.5 V             :         : 7         : N              
+Data_BUS_READ[20]            : K22       : input  : 2.5 V             :         : 7         : N              
 VCCA                         : K23       : power  :                   : 2.5V    :           :                
-Data_BUS_WRITE[11]           : K24       : output : 2.5 V             :         : 6         : N              
-CS_P                         : K25       : output : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[25]           : K26       : output : 2.5 V             :         : 6         : N              
-Data_BUS_READ[9]             : K27       : input  : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[2]            : K28       : output : 2.5 V             :         : 6         : N              
-ADDR[4]                      : K29       : output : 2.5 V             :         : 6         : N              
-ADDR[9]                      : K30       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[14]            : K24       : input  : 2.5 V             :         : 6         : N              
+ADDR[21]                     : K25       : output : 2.5 V             :         : 6         : N              
+ADDR[11]                     : K26       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[4]             : K27       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_READ[21]            : K28       : input  : 2.5 V             :         : 6         : N              
+Data_BUS_WRITE[27]           : K29       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[0]             : K30       : input  : 2.5 V             :         : 6         : N              
 GXB_GND*                     : L1        :        :                   :         : QL1       :                
 GXB_GND*                     : L2        :        :                   :         : QL1       :                
 GND                          : L3        : gnd    :                   :         :           :                
@@ -695,12 +695,12 @@ GND                          : L21       : gnd    :                   :         
 VCCIO6                       : L22       : power  :                   : 2.5V    : 6         :                
 GND                          : L23       : gnd    :                   :         :           :                
 VCCIO6                       : L24       : power  :                   : 2.5V    : 6         :                
-ADDR[16]                     : L25       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[28]            : L25       : input  : 2.5 V             :         : 6         : N              
 GND                          : L26       : gnd    :                   :         :           :                
-Data_BUS_WRITE[13]           : L27       : output : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[5]            : L28       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[27]            : L27       : input  : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[17]            : L28       : input  : 2.5 V             :         : 6         : N              
 GND                          : L29       : gnd    :                   :         :           :                
-ADDR[8]                      : L30       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[13]                : L30       : output : 2.5 V             :         : 6         : N              
 GND                          : M1        : gnd    :                   :         :           :                
 GND                          : M2        : gnd    :                   :         :           :                
 GXB_NC                       : M3        :        :                   :         : QL1       :                
@@ -721,16 +721,16 @@ VCCINT                       : M17       : power  :                   : 1.2V    
 GND                          : M18       : gnd    :                   :         :           :                
 VCCINT                       : M19       : power  :                   : 1.2V    :           :                
 GND                          : M20       : gnd    :                   :         :           :                
-Data_BUS_READ[21]            : M21       : input  : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[26]           : M22       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[17]            : M21       : input  : 2.5 V             :         : 6         : N              
+ADDR[26]                     : M22       : output : 2.5 V             :         : 6         : N              
 VCCIO6                       : M23       : power  :                   : 2.5V    : 6         :                
 VCCIO6                       : M24       : power  :                   : 2.5V    : 6         :                
-ADDR[27]                     : M25       : output : 2.5 V             :         : 6         : N              
-Data_BUS_READ[13]            : M26       : input  : 2.5 V             :         : 6         : N              
-ADDR[25]                     : M27       : output : 2.5 V             :         : 6         : N              
-Prog_BUS_READ[18]            : M28       : input  : 2.5 V             :         : 6         : N              
-ADDR[5]                      : M29       : output : 2.5 V             :         : 6         : N              
-ADDR[31]                     : M30       : output : 2.5 V             :         : 6         : N              
+ADDR[30]                     : M25       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[6]                 : M26       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[4]                 : M27       : output : 2.5 V             :         : 6         : N              
+ADDR[3]                      : M28       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[5]             : M29       : input  : 2.5 V             :         : 6         : N              
+ADDR_Prog[3]                 : M30       : output : 2.5 V             :         : 6         : N              
 GXB_GND*                     : N1        :        :                   :         : QL1       :                
 GXB_GND*                     : N2        :        :                   :         : QL1       :                
 GND                          : N3        : gnd    :                   :         :           :                
@@ -751,16 +751,16 @@ GND                          : N17       : gnd    :                   :         
 VCCINT                       : N18       : power  :                   : 1.2V    :           :                
 GND                          : N19       : gnd    :                   :         :           :                
 VCCINT                       : N20       : power  :                   : 1.2V    :           :                
-Data_BUS_WRITE[28]           : N21       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[23]            : N21       : input  : 2.5 V             :         : 6         : N              
 VCCIO6                       : N22       : power  :                   : 2.5V    : 6         :                
 VCCIO6                       : N23       : power  :                   : 2.5V    : 6         :                
-Prog_BUS_READ[1]             : N24       : input  : 2.5 V             :         : 6         : N              
-Data_BUS_WRITE[12]           : N25       : output : 2.5 V             :         : 6         : N              
-ADDR[3]                      : N26       : output : 2.5 V             :         : 6         : N              
-ADDR[13]                     : N27       : output : 2.5 V             :         : 6         : N              
-ADDR[14]                     : N28       : output : 2.5 V             :         : 6         : N              
-ADDR[18]                     : N29       : output : 2.5 V             :         : 6         : N              
-ADDR[12]                     : N30       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[11]            : N24       : input  : 2.5 V             :         : 6         : N              
+ADDR_Prog[5]                 : N25       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[8]                 : N26       : output : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[19]            : N27       : input  : 2.5 V             :         : 6         : N              
+Prog_BUS_READ[9]             : N28       : input  : 2.5 V             :         : 6         : N              
+ADDR_Prog[2]                 : N29       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[7]                 : N30       : output : 2.5 V             :         : 6         : N              
 GND                          : P1        : gnd    :                   :         :           :                
 GND                          : P2        : gnd    :                   :         :           :                
 GXB_NC                       : P3        :        :                   :         : QL1       :                
@@ -781,16 +781,16 @@ VCCINT                       : P17       : power  :                   : 1.2V    
 GND                          : P18       : gnd    :                   :         :           :                
 VCCINT                       : P19       : power  :                   : 1.2V    :           :                
 GND                          : P20       : gnd    :                   :         :           :                
-Data_BUS_WRITE[6]            : P21       : output : 2.5 V             :         : 6         : N              
+Data_BUS_READ[23]            : P21       : input  : 2.5 V             :         : 6         : N              
 VCCIO6                       : P22       : power  :                   : 2.5V    : 6         :                
 GND                          : P23       : gnd    :                   :         :           :                
 VCCIO6                       : P24       : power  :                   : 2.5V    : 6         :                
-ADDR[26]                     : P25       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[1]                 : P25       : output : 2.5 V             :         : 6         : N              
 GND                          : P26       : gnd    :                   :         :           :                
-ADDR[20]                     : P27       : output : 2.5 V             :         : 6         : N              
-ADDR[28]                     : P28       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[18]                : P27       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[24]                : P28       : output : 2.5 V             :         : 6         : N              
 GND                          : P29       : gnd    :                   :         :           :                
-Data_BUS_WRITE[22]           : P30       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[25]                : P30       : output : 2.5 V             :         : 6         : N              
 GXB_GND*                     : R1        :        :                   :         : QL1       :                
 GXB_GND*                     : R2        :        :                   :         : QL1       :                
 GND                          : R3        : gnd    :                   :         :           :                
@@ -814,13 +814,13 @@ VCCINT                       : R20       : power  :                   : 1.2V    
 GND                          : R21       : gnd    :                   :         :           :                
 VCCIO6                       : R22       : power  :                   : 2.5V    : 6         :                
 VCCIO6                       : R23       : power  :                   : 2.5V    : 6         :                
-ADDR[11]                     : R24       : output : 2.5 V             :         : 6         : N              
-Prog_BUS_READ[31]            : R25       : input  : 2.5 V             :         : 6         : N              
-ADDR[22]                     : R26       : output : 2.5 V             :         : 6         : N              
-ADDR_Prog[13]                : R27       : output : 2.5 V             :         : 6         : N              
-ADDR[21]                     : R28       : output : 2.5 V             :         : 6         : N              
-Prog_BUS_READ[11]            : R29       : input  : 2.5 V             :         : 6         : N              
-ADDR[29]                     : R30       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[10]                : R24       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[29]                : R25       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[9]                 : R26       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[16]                : R27       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[23]                : R28       : output : 2.5 V             :         : 6         : N              
+ADDR_Prog[28]                : R29       : output : 2.5 V             :         : 6         : N              
+ADDR[25]                     : R30       : output : 2.5 V             :         : 6         : N              
 GND                          : T1        : gnd    :                   :         :           :                
 GND                          : T2        : gnd    :                   :         :           :                
 GXB_NC                       : T3        :        :                   :         : QL0       :                
@@ -841,14 +841,14 @@ VCCINT                       : T17       : power  :                   : 1.2V    
 GND                          : T18       : gnd    :                   :         :           :                
 VCCINT                       : T19       : power  :                   : 1.2V    :           :                
 GND                          : T20       : gnd    :                   :         :           :                
-Prog_BUS_READ[22]            : T21       : input  : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[10]            : T21       : input  : 2.5 V             :         : 5         : N              
 GND                          : T22       : gnd    :                   :         :           :                
-ADDR_Prog[9]                 : T23       : output : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[7]             : T24       : input  : 2.5 V             :         : 5         : N              
-ADDR_Prog[29]                : T25       : output : 2.5 V             :         : 5         : N              
-ADDR_Prog[6]                 : T26       : output : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[16]            : T27       : input  : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[26]            : T28       : input  : 2.5 V             :         : 6         : N              
+ADDR_Prog[30]                : T23       : output : 2.5 V             :         : 5         : N              
+ADDR[4]                      : T24       : output : 2.5 V             :         : 5         : N              
+Data_BUS_WRITE[10]           : T25       : output : 2.5 V             :         : 5         : N              
+ADDR[7]                      : T26       : output : 2.5 V             :         : 5         : N              
+ADDR_Prog[27]                : T27       : output : 2.5 V             :         : 5         : N              
+ADDR_Prog[26]                : T28       : output : 2.5 V             :         : 6         : N              
 GND+                         : T29       :        :                   :         : 6         :                
 GND+                         : T30       :        :                   :         : 6         :                
 GXB_GND*                     : U1        :        :                   :         : QL0       :                
@@ -871,16 +871,16 @@ GND                          : U17       : gnd    :                   :         
 VCCINT                       : U18       : power  :                   : 1.2V    :           :                
 GND                          : U19       : gnd    :                   :         :           :                
 VCCINT                       : U20       : power  :                   : 1.2V    :           :                
-ADDR_Prog[16]                : U21       : output : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[1]             : U21       : input  : 2.5 V             :         : 5         : N              
 VCCIO5                       : U22       : power  :                   : 2.5V    : 5         :                
 GND                          : U23       : gnd    :                   :         :           :                
 VCCIO5                       : U24       : power  :                   : 2.5V    : 5         :                
-ADDR_Prog[18]                : U25       : output : 2.5 V             :         : 5         : N              
+CS                           : U25       : output : 2.5 V             :         : 5         : N              
 GND                          : U26       : gnd    :                   :         :           :                
-ADDR_Prog[2]                 : U27       : output : 2.5 V             :         : 5         : N              
-ADDR_Prog[5]                 : U28       : output : 2.5 V             :         : 5         : N              
+ADDR[2]                      : U27       : output : 2.5 V             :         : 5         : N              
+ADDR_Prog[22]                : U28       : output : 2.5 V             :         : 5         : N              
 GND                          : U29       : gnd    :                   :         :           :                
-ADDR_Prog[8]                 : U30       : output : 2.5 V             :         : 5         : N              
+ADDR[6]                      : U30       : output : 2.5 V             :         : 5         : N              
 GND                          : V1        : gnd    :                   :         :           :                
 GND                          : V2        : gnd    :                   :         :           :                
 GXB_NC                       : V3        :        :                   :         : QL0       :                
@@ -901,14 +901,14 @@ VCCINT                       : V17       : power  :                   : 1.2V    
 GND                          : V18       : gnd    :                   :         :           :                
 VCCINT                       : V19       : power  :                   : 1.2V    :           :                
 GND                          : V20       : gnd    :                   :         :           :                
-ADDR_Prog[11]                : V21       : output : 2.5 V             :         : 5         : N              
+Data_BUS_READ[7]             : V21       : input  : 2.5 V             :         : 5         : N              
 VCCIO5                       : V22       : power  :                   : 2.5V    : 5         :                
 VCCIO5                       : V23       : power  :                   : 2.5V    : 5         :                
 GND                          : V24       : gnd    :                   :         :           :                
-ADDR_Prog[23]                : V25       : output : 2.5 V             :         : 5         : N              
-Data_BUS_WRITE[17]           : V26       : output : 2.5 V             :         : 5         : N              
-ADDR_Prog[15]                : V27       : output : 2.5 V             :         : 5         : N              
-ADDR_Prog[26]                : V28       : output : 2.5 V             :         : 5         : N              
+ADDR[8]                      : V25       : output : 2.5 V             :         : 5         : N              
+Data_BUS_WRITE[6]            : V26       : output : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[15]            : V27       : input  : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[24]            : V28       : input  : 2.5 V             :         : 5         : N              
 GND+                         : V29       :        :                   :         : 5         :                
 GND+                         : V30       :        :                   :         : 5         :                
 GXB_GND*                     : W1        :        :                   :         : QL0       :                
@@ -935,12 +935,12 @@ GND                          : W21       : gnd    :                   :         
 VCCIO5                       : W22       : power  :                   : 2.5V    : 5         :                
 VCCIO5                       : W23       : power  :                   : 2.5V    : 5         :                
 VCCIO5                       : W24       : power  :                   : 2.5V    : 5         :                
-ADDR_Prog[3]                 : W25       : output : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[4]             : W26       : input  : 2.5 V             :         : 5         : N              
-ADDR_Prog[7]                 : W27       : output : 2.5 V             :         : 5         : N              
-Prog_BUS_READ[27]            : W28       : input  : 2.5 V             :         : 5         : N              
-ADDR_Prog[20]                : W29       : output : 2.5 V             :         : 5         : N              
-ADDR_Prog[25]                : W30       : output : 2.5 V             :         : 5         : N              
+ADDR[9]                      : W25       : output : 2.5 V             :         : 5         : N              
+ADDR_Prog[20]                : W26       : output : 2.5 V             :         : 5         : N              
+ADDR_Prog[0]                 : W27       : output : 2.5 V             :         : 5         : N              
+ADDR[27]                     : W28       : output : 2.5 V             :         : 5         : N              
+Prog_BUS_READ[7]             : W29       : input  : 2.5 V             :         : 5         : N              
+Data_BUS_WRITE[8]            : W30       : output : 2.5 V             :         : 5         : N              
 GND                          : Y1        : gnd    :                   :         :           :                
 GND                          : Y2        : gnd    :                   :         :           :                
 GXB_NC                       : Y3        :        :                   :         : QL0       :                
@@ -960,14 +960,14 @@ GND                          : Y16       : gnd    :                   :         
 RESERVED_INPUT_WITH_WEAK_PULLUP : Y17       :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : Y18       :        :                   :         : 4         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : Y19       :        :                   :         : 4         :                
-Prog_BUS_READ[9]             : Y20       : input  : 2.5 V             :         : 4         : N              
-ADDR_Prog[0]                 : Y21       : output : 2.5 V             :         : 4         : N              
-ADDR_Prog[24]                : Y22       : output : 2.5 V             :         : 5         : N              
+Data_BUS_READ[4]             : Y20       : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y21       :        :                   :         : 4         :                
+ADDR[0]                      : Y22       : output : 2.5 V             :         : 5         : N              
 GND                          : Y23       : gnd    :                   :         :           :                
 VCCIO5                       : Y24       : power  :                   : 2.5V    : 5         :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : Y25       :        :                   :         : 5         :                
 GND                          : Y26       : gnd    :                   :         :           :                
 RESERVED_INPUT_WITH_WEAK_PULLUP : Y27       :        :                   :         : 5         :                
-Data_BUS_WRITE[24]           : Y28       : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : Y28       :        :                   :         : 5         :                
 GND                          : Y29       : gnd    :                   :         :           :                
-Data_BUS_WRITE[0]            : Y30       : output : 2.5 V             :         : 5         : N              
+ADDR[22]                     : Y30       : output : 2.5 V             :         : 5         : N              

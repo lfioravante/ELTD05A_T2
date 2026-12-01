@@ -1,5 +1,5 @@
 Analysis & Synthesis report for risc
-Fri Nov 27 00:23:17 2026
+Tue Dec  1 16:51:03 2026
 Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 
 
@@ -97,13 +97,13 @@ refer to the applicable agreement for further details.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +------------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Fri Nov 27 00:23:17 2026       ;
+; Analysis & Synthesis Status        ; Successful - Tue Dec  1 16:51:03 2026       ;
 ; Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
 ; Revision Name                      ; risc                                        ;
 ; Top-level Entity Name              ; risc                                        ;
 ; Family                             ; Cyclone IV GX                               ;
-; Total logic elements               ; 3,074                                       ;
-;     Total combinational functions  ; 1,969                                       ;
+; Total logic elements               ; 3,138                                       ;
+;     Total combinational functions  ; 2,033                                       ;
 ;     Dedicated logic registers      ; 1,338                                       ;
 ; Total registers                    ; 1338                                        ;
 ; Total pins                         ; 165                                         ;
@@ -282,8 +282,8 @@ refer to the applicable agreement for further details.
 ;                          ;                  ;
 ; Maximum fan-out node     ; CLK_SYS          ;
 ; Maximum fan-out          ; 1404             ;
-; Total fan-out            ; 13257            ;
-; Average fan-out          ; 3.58             ;
+; Total fan-out            ; 13452            ;
+; Average fan-out          ; 3.57             ;
 +--------------------------+------------------+
 
 
@@ -292,40 +292,40 @@ refer to the applicable agreement for further details.
 +--------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+-----------+------+--------------+----------------------------------------------------------------------------------------------+-------------------+--------------+
 ; Compilation Hierarchy Node                 ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; DSP 36x36 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                          ; Entity Name       ; Library Name ;
 +--------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+-----------+------+--------------+----------------------------------------------------------------------------------------------+-------------------+--------------+
-; |risc                                      ; 1969 (128)          ; 1338 (36)                 ; 65536       ; 0            ; 0       ; 0         ; 0         ; 165  ; 0            ; |risc                                                                                        ; risc              ; work         ;
-;    |ADDRDecoding:u_ADDRDecoding_Data|      ; 40 (40)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|ADDRDecoding:u_ADDRDecoding_Data                                                       ; ADDRDecoding      ; work         ;
+; |risc                                      ; 2033 (201)          ; 1338 (36)                 ; 65536       ; 0            ; 0       ; 0         ; 0         ; 165  ; 0            ; |risc                                                                                        ; risc              ; work         ;
+;    |ADDRDecoding:u_ADDRDecoding_Data|      ; 39 (39)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|ADDRDecoding:u_ADDRDecoding_Data                                                       ; ADDRDecoding      ; work         ;
 ;    |ADDRDecoding_Prog:u_ADDRDecoding_Prog| ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|ADDRDecoding_Prog:u_ADDRDecoding_Prog                                                  ; ADDRDecoding_Prog ; work         ;
 ;    |InstMem:u_InstMem|                     ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|InstMem:u_InstMem                                                                      ; InstMem           ; work         ;
 ;       |altsyncram:altsyncram_component|    ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|InstMem:u_InstMem|altsyncram:altsyncram_component                                      ; altsyncram        ; work         ;
 ;          |altsyncram_jv91:auto_generated|  ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|InstMem:u_InstMem|altsyncram:altsyncram_component|altsyncram_jv91:auto_generated       ; altsyncram_jv91   ; work         ;
-;    |Multiplicador:u_Multiplicador|         ; 64 (0)              ; 41 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador                                                          ; Multiplicador     ; work         ;
+;    |Multiplicador:u_Multiplicador|         ; 65 (0)              ; 41 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador                                                          ; Multiplicador     ; work         ;
 ;       |ACC:acc|                            ; 35 (35)             ; 33 (33)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador|ACC:acc                                                  ; ACC               ; work         ;
 ;       |Adder:adder|                        ; 17 (17)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador|Adder:adder                                              ; Adder             ; work         ;
 ;       |CONTROL:control|                    ; 7 (7)               ; 4 (4)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador|CONTROL:control                                          ; CONTROL           ; work         ;
-;       |Counter:counter|                    ; 5 (5)               ; 4 (4)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador|Counter:counter                                          ; Counter           ; work         ;
+;       |Counter:counter|                    ; 6 (6)               ; 4 (4)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|Multiplicador:u_Multiplicador|Counter:counter                                          ; Counter           ; work         ;
 ;    |PLL:u_PLL|                             ; 0 (0)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|PLL:u_PLL                                                                              ; PLL               ; work         ;
 ;       |altpll:altpll_component|            ; 0 (0)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|PLL:u_PLL|altpll:altpll_component                                                      ; altpll            ; work         ;
 ;          |PLL_altpll:auto_generated|       ; 0 (0)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|PLL:u_PLL|altpll:altpll_component|PLL_altpll:auto_generated                            ; PLL_altpll        ; work         ;
 ;    |alu:u_alu|                             ; 107 (107)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|alu:u_alu                                                                              ; alu               ; work         ;
-;    |control:u_control|                     ; 5 (5)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|control:u_control                                                                      ; control           ; work         ;
+;    |control:u_control|                     ; 6 (6)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|control:u_control                                                                      ; control           ; work         ;
 ;    |datamemory:u_datamemory|               ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|datamemory:u_datamemory                                                                ; datamemory        ; work         ;
 ;       |altsyncram:altsyncram_component|    ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|datamemory:u_datamemory|altsyncram:altsyncram_component                                ; altsyncram        ; work         ;
 ;          |altsyncram_28i1:auto_generated|  ; 0 (0)               ; 0 (0)                     ; 32768       ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|datamemory:u_datamemory|altsyncram:altsyncram_component|altsyncram_28i1:auto_generated ; altsyncram_28i1   ; work         ;
 ;    |mux:u_mux_alu_b|                       ; 32 (32)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|mux:u_mux_alu_b                                                                        ; mux               ; work         ;
 ;    |mux:u_mux_wb|                          ; 32 (32)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|mux:u_mux_wb                                                                           ; mux               ; work         ;
-;    |pc:u_pc|                               ; 98 (98)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|pc:u_pc                                                                                ; pc                ; work         ;
+;    |pc:u_pc|                               ; 97 (97)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|pc:u_pc                                                                                ; pc                ; work         ;
 ;    |register:u_reg_EXMEM_B|                ; 0 (0)               ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_EXMEM_B                                                                 ; register          ; work         ;
 ;    |register:u_reg_EXMEM_CTRL|             ; 0 (0)               ; 8 (8)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_EXMEM_CTRL                                                              ; register          ; work         ;
 ;    |register:u_reg_EXMEM_D|                ; 32 (32)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_EXMEM_D                                                                 ; register          ; work         ;
-;    |register:u_reg_IDEX_A|                 ; 4 (4)               ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_IDEX_A                                                                  ; register          ; work         ;
-;    |register:u_reg_IDEX_B|                 ; 4 (4)               ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_IDEX_B                                                                  ; register          ; work         ;
+;    |register:u_reg_IDEX_A|                 ; 32 (32)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_IDEX_A                                                                  ; register          ; work         ;
+;    |register:u_reg_IDEX_B|                 ; 32 (32)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_IDEX_B                                                                  ; register          ; work         ;
 ;    |register:u_reg_IDEX_CTRL|              ; 20 (20)             ; 13 (13)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_IDEX_CTRL                                                               ; register          ; work         ;
 ;    |register:u_reg_IDEX_IMM|               ; 0 (0)               ; 16 (16)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_IDEX_IMM                                                                ; register          ; work         ;
 ;    |register:u_reg_MEMWB_CS|               ; 1 (1)               ; 1 (1)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_MEMWB_CS                                                                ; register          ; work         ;
 ;    |register:u_reg_MEMWB_CTRL|             ; 0 (0)               ; 7 (7)                     ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_MEMWB_CTRL                                                              ; register          ; work         ;
 ;    |register:u_reg_MEMWB_D|                ; 0 (0)               ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_MEMWB_D                                                                 ; register          ; work         ;
 ;    |register:u_reg_MEMWB_EXT|              ; 0 (0)               ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|register:u_reg_MEMWB_EXT                                                               ; register          ; work         ;
-;    |registerfile:u_registerfile|           ; 1395 (1395)         ; 992 (992)                 ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|registerfile:u_registerfile                                                            ; registerfile      ; work         ;
+;    |registerfile:u_registerfile|           ; 1330 (1330)         ; 992 (992)                 ; 0           ; 0            ; 0       ; 0         ; 0         ; 0    ; 0            ; |risc|registerfile:u_registerfile                                                            ; registerfile      ; work         ;
 +--------------------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+-----------+------+--------------+----------------------------------------------------------------------------------------------+-------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -370,7 +370,39 @@ Encoding Type:  One-Hot
 ; Register name                            ; Reason for Removal                               ;
 +------------------------------------------+--------------------------------------------------+
 ; register:u_reg_IDEX_IMM|data_out[16..31] ; Merged with register:u_reg_IDEX_IMM|data_out[15] ;
-; Total Number of Removed Registers = 16   ;                                                  ;
+; registerfile:u_registerfile|regs[0][0]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][31]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][30]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][29]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][28]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][27]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][26]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][25]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][24]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][23]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][22]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][21]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][20]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][19]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][18]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][17]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][16]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][15]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][14]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][13]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][12]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][11]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][10]  ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][9]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][8]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][7]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][6]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][5]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][4]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][3]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][2]   ; Stuck at GND due to stuck port clock_enable      ;
+; registerfile:u_registerfile|regs[0][1]   ; Stuck at GND due to stuck port clock_enable      ;
+; Total Number of Removed Registers = 48   ;                                                  ;
 +------------------------------------------+--------------------------------------------------+
 
 
@@ -380,8 +412,8 @@ Encoding Type:  One-Hot
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
 ; Total registers                              ; 1338  ;
-; Number of registers using Synchronous Clear  ; 0     ;
-; Number of registers using Synchronous Load   ; 58    ;
+; Number of registers using Synchronous Clear  ; 64    ;
+; Number of registers using Synchronous Load   ; 122   ;
 ; Number of registers using Asynchronous Clear ; 1130  ;
 ; Number of registers using Asynchronous Load  ; 0     ;
 ; Number of registers using Clock Enable       ; 1034  ;
@@ -412,217 +444,363 @@ Encoding Type:  One-Hot
 ; 6:1                ; 16 bits   ; 64 LEs        ; 16 LEs               ; 48 LEs                 ; Yes        ; |risc|Multiplicador:u_Multiplicador|ACC:acc|acc_reg[0]        ;
 ; 7:1                ; 16 bits   ; 64 LEs        ; 32 LEs               ; 32 LEs                 ; Yes        ; |risc|Multiplicador:u_Multiplicador|ACC:acc|acc_reg[31]       ;
 ; 65:1               ; 3 bits    ; 129 LEs       ; 27 LEs               ; 102 LEs                ; Yes        ; |risc|register:u_reg_IDEX_CTRL|data_out[5]                    ;
-; 33:1               ; 32 bits   ; 704 LEs       ; 704 LEs              ; 0 LEs                  ; Yes        ; |risc|register:u_reg_IDEX_B|data_out[12]                      ;
-; 33:1               ; 32 bits   ; 704 LEs       ; 704 LEs              ; 0 LEs                  ; Yes        ; |risc|register:u_reg_IDEX_A|data_out[11]                      ;
+; 34:1               ; 32 bits   ; 704 LEs       ; 704 LEs              ; 0 LEs                  ; Yes        ; |risc|register:u_reg_IDEX_A|data_out[17]                      ;
+; 34:1               ; 32 bits   ; 704 LEs       ; 704 LEs              ; 0 LEs                  ; Yes        ; |risc|register:u_reg_IDEX_B|data_out[18]                      ;
 ; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |risc|alu:u_alu|data_out[8]                                   ;
 ; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |risc|comb                                                    ;
-; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |risc|mux:u_mux_wb|data_out[14]                               ;
-; 6:1                ; 2 bits    ; 8 LEs         ; 6 LEs                ; 2 LEs                  ; No         ; |risc|Multiplicador:u_Multiplicador|CONTROL:control|Selector3 ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |risc|mux:u_mux_wb|data_out[10]                               ;
+; 6:1                ; 2 bits    ; 8 LEs         ; 6 LEs                ; 2 LEs                  ; No         ; |risc|Multiplicador:u_Multiplicador|CONTROL:control|Selector1 ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------+
 
 
-+------------------------------------------------------------------+
-; Source assignments for Top-level Entity: |risc                   ;
-+------------------------------+-------+------+--------------------+
-; Assignment                   ; Value ; From ; To                 ;
-+------------------------------+-------+------+--------------------+
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[31]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[31]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[30]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[30]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[29]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[29]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[28]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[28]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[27]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[27]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[26]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[26]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[25]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[25]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[24]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[24]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[23]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[23]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[22]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[22]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[21]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[21]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[20]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[20]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[19]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[19]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[18]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[18]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[17]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[17]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[16]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[16]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[15]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[15]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[14]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[14]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[13]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[13]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[12]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[12]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[11]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[11]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[10]           ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[10]           ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[9]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[9]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[8]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[8]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[7]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[7]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[6]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[6]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[5]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[5]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[4]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[4]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[3]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[3]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[2]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[2]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[1]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[1]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[0]            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[0]            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; CLK_SYS            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; CLK_SYS            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; CLK_MUL            ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; CLK_MUL            ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[31] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[31] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[30] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[30] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[29] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[29] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[28] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[28] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[27] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[27] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[26] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[26] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[25] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[25] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[24] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[24] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[23] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[23] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[22] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[22] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[21] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[21] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[20] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[20] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[19] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[19] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[18] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[18] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[17] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[17] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[16] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[16] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[15] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[15] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[14] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[14] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[13] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[13] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[12] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[12] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[11] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[11] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[10] ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[10] ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[9]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[9]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[8]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[8]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[7]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[7]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[6]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[6]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[5]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[5]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[4]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[4]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[3]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[3]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[2]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[2]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[1]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[1]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack_data[0]  ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack_data[0]  ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[31]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[31]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[30]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[30]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[29]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[29]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[28]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[28]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[27]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[27]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[26]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[26]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[25]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[25]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[24]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[24]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[23]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[23]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[22]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[22]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[21]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[21]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[20]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[20]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[19]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[19]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[18]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[18]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[17]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[17]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[16]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[16]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[15]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[15]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[14]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[14]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[13]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[13]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[12]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[12]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[11]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[11]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[10]             ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[10]             ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[9]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[9]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[8]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[8]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[7]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[7]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[6]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[6]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[5]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[5]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[4]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[4]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[3]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[3]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[2]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[2]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[1]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[1]              ;
-; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[0]              ;
-; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[0]              ;
-+------------------------------+-------+------+--------------------+
++----------------------------------------------------------------+
+; Source assignments for Top-level Entity: |risc                 ;
++------------------------------+-------+------+------------------+
+; Assignment                   ; Value ; From ; To               ;
++------------------------------+-------+------+------------------+
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[31]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[31]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[30]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[30]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[29]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[29]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[28]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[28]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[27]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[27]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[26]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[26]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[25]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[25]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[24]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[24]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[23]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[23]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[22]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[22]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[21]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[21]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[20]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[20]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[19]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[19]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[18]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[18]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[17]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[17]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[16]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[16]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[15]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[15]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[14]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[14]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[13]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[13]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[12]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[12]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[11]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[11]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[10]         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[10]         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[9]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[9]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[8]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[8]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[7]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[7]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[6]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[6]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[5]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[5]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[4]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[4]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[3]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[3]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[2]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[2]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[1]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[1]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; INST[0]          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; INST[0]          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchFlag       ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchFlag       ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; CLK_SYS          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; CLK_SYS          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; CLK_MUL          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; CLK_MUL          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpFlag          ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpFlag          ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[25]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[25]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[24]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[24]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[23]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[23]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[22]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[22]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[21]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[21]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[20]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[20]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[19]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[19]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[18]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[18]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[17]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[17]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[16]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[16]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[15]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[15]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[14]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[14]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[13]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[13]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[12]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[12]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[11]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[11]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[10]   ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[10]   ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[9]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[9]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[8]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[8]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[7]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[7]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[6]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[6]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[5]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[5]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[4]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[4]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[3]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[3]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[2]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[2]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[1]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[1]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; jmpAddress[0]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; jmpAddress[0]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[31] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[31] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[30] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[30] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[29] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[29] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[28] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[28] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[27] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[27] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[26] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[26] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[25] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[25] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[24] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[24] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[23] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[23] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[22] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[22] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[21] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[21] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[20] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[20] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[19] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[19] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[18] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[18] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[17] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[17] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[16] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[16] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[15] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[15] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[14] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[14] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[13] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[13] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[12] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[12] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[11] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[11] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[10] ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[10] ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[9]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[9]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[8]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[8]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[7]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[7]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[6]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[6]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[5]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[5]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[4]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[4]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[3]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[3]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[2]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[2]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[1]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[1]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; branchOffset[0]  ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; branchOffset[0]  ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; zeroFlag         ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; zeroFlag         ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[9]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[9]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[8]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[8]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[7]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[7]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[6]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[6]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[5]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[5]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[4]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[4]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[3]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[3]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[2]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[2]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[1]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[1]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iAddress[0]      ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iAddress[0]      ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; iWE              ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; iWE              ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; CS_WB            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; CS_WB            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[31]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[31]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[30]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[30]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[29]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[29]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[28]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[28]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[27]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[27]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[26]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[26]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[25]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[25]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[24]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[24]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[23]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[23]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[22]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[22]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[21]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[21]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[20]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[20]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[19]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[19]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[18]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[18]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[17]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[17]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[16]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[16]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[15]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[15]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[14]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[14]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[13]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[13]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[12]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[12]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[11]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[11]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[10]    ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[10]    ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[9]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[9]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[8]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[8]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[7]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[7]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[6]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[6]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[5]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[5]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[4]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[4]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[3]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[3]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[2]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[2]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[1]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[1]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; writeBack[0]     ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; writeBack[0]     ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[31]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[31]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[30]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[30]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[29]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[29]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[28]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[28]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[27]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[27]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[26]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[26]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[25]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[25]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[24]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[24]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[23]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[23]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[22]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[22]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[21]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[21]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[20]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[20]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[19]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[19]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[18]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[18]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[17]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[17]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[16]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[16]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[15]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[15]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[14]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[14]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[13]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[13]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[12]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[12]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[11]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[11]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[10]           ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[10]           ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[9]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[9]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[8]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[8]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[7]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[7]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[6]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[6]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[5]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[5]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[4]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[4]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[3]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[3]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[2]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[2]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[1]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[1]            ;
+; IGNORE_LCELL_BUFFERS         ; off   ; -    ; PC[0]            ;
+; REMOVE_REDUNDANT_LOGIC_CELLS ; off   ; -    ; PC[0]            ;
++------------------------------+-------+------+------------------+
 
 
 +---------------------------------------------------------------------------------------------------------+
@@ -1612,23 +1790,24 @@ Note: In order to hide this table in the UI and the text report file, please set
 ;     CLR               ; 70                          ;
 ;     CLR SLD           ; 26                          ;
 ;     ENA CLR           ; 1034                        ;
+;     SCLR SLD          ; 64                          ;
 ;     SLD               ; 32                          ;
-;     plain             ; 176                         ;
-; cycloneiii_lcell_comb ; 1971                        ;
-;     arith             ; 168                         ;
-;         2 data inputs ; 90                          ;
-;         3 data inputs ; 78                          ;
-;     normal            ; 1803                        ;
+;     plain             ; 112                         ;
+; cycloneiii_lcell_comb ; 2035                        ;
+;     arith             ; 167                         ;
+;         2 data inputs ; 88                          ;
+;         3 data inputs ; 79                          ;
+;     normal            ; 1868                        ;
 ;         0 data inputs ; 1                           ;
-;         1 data inputs ; 39                          ;
+;         1 data inputs ; 109                         ;
 ;         2 data inputs ; 13                          ;
-;         3 data inputs ; 211                         ;
-;         4 data inputs ; 1539                        ;
+;         3 data inputs ; 257                         ;
+;         4 data inputs ; 1488                        ;
 ; cycloneiii_ram_block  ; 64                          ;
 ; cycloneiv_pll         ; 1                           ;
 ;                       ;                             ;
-; Max LUT depth         ; 12.10                       ;
-; Average LUT depth     ; 5.85                        ;
+; Max LUT depth         ; 13.10                       ;
+; Average LUT depth     ; 5.18                        ;
 +-----------------------+-----------------------------+
 
 
@@ -1647,7 +1826,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
-    Info: Processing started: Fri Nov 27 00:22:51 2026
+    Info: Processing started: Tue Dec  1 16:50:37 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off risc -c risc
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
@@ -1674,7 +1853,7 @@ Info (12021): Found 1 design units, including 1 entities, in source file control
 Info (12021): Found 1 design units, including 1 entities, in source file register.v
     Info (12023): Found entity 1: register File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/register.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file register_TB.v
-    Info (12023): Found entity 1: register_TB File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/register_TB.v Line: 2
+    Info (12023): Found entity 1: register_TB File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/register_TB.v Line: 3
 Warning (12090): Entity "mux" obtained from "mux.v" instead of from Quartus Prime megafunction library File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/mux.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file mux.v
     Info (12023): Found entity 1: mux File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/mux.v Line: 1
@@ -1687,7 +1866,7 @@ Info (12021): Found 1 design units, including 1 entities, in source file extend_
 Info (12021): Found 1 design units, including 1 entities, in source file pc.v
     Info (12023): Found entity 1: pc File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/pc.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file pc_TB.v
-    Info (12023): Found entity 1: pc_TB File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/pc_TB.v Line: 2
+    Info (12023): Found entity 1: pc_TB File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/pc_TB.v Line: 3
 Info (12021): Found 1 design units, including 1 entities, in source file alu.v
     Info (12023): Found entity 1: alu File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/alu.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file alu_TB.v
@@ -1719,11 +1898,11 @@ Info (12021): Found 1 design units, including 1 entities, in source file Multipl
 Info (12021): Found 1 design units, including 1 entities, in source file PLL/PLL.v
     Info (12023): Found entity 1: PLL File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/PLL/PLL.v Line: 39
 Info (12021): Found 1 design units, including 1 entities, in source file risc.v
-    Info (12023): Found entity 1: risc File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 16
+    Info (12023): Found entity 1: risc File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 62
 Info (12021): Found 1 design units, including 1 entities, in source file risc_TB.v
     Info (12023): Found entity 1: risc_TB File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc_TB.v Line: 3
 Info (12127): Elaborating entity "risc" for the top level hierarchy
-Info (12128): Elaborating entity "PLL" for hierarchy "PLL:u_PLL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 51
+Info (12128): Elaborating entity "PLL" for hierarchy "PLL:u_PLL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 98
 Info (12128): Elaborating entity "altpll" for hierarchy "PLL:u_PLL|altpll:altpll_component" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/PLL/PLL.v Line: 107
 Info (12130): Elaborated megafunction instantiation "PLL:u_PLL|altpll:altpll_component" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/PLL/PLL.v Line: 107
 Info (12133): Instantiated megafunction "PLL:u_PLL|altpll:altpll_component" with the following parameter: File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/PLL/PLL.v Line: 107
@@ -1789,9 +1968,9 @@ Info (12133): Instantiated megafunction "PLL:u_PLL|altpll:altpll_component" with
 Info (12021): Found 1 design units, including 1 entities, in source file db/PLL_altpll.v
     Info (12023): Found entity 1: PLL_altpll File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/db/PLL_altpll.v Line: 29
 Info (12128): Elaborating entity "PLL_altpll" for hierarchy "PLL:u_PLL|altpll:altpll_component|PLL_altpll:auto_generated" File: /home/lucas/intelFPGA_lite/18.1/quartus/libraries/megafunctions/altpll.tdf Line: 897
-Info (12128): Elaborating entity "pc" for hierarchy "pc:u_pc" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 97
-Info (12128): Elaborating entity "ADDRDecoding_Prog" for hierarchy "ADDRDecoding_Prog:u_ADDRDecoding_Prog" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
-Info (12128): Elaborating entity "InstMem" for hierarchy "InstMem:u_InstMem" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 111
+Info (12128): Elaborating entity "pc" for hierarchy "pc:u_pc" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 147
+Info (12128): Elaborating entity "ADDRDecoding_Prog" for hierarchy "ADDRDecoding_Prog:u_ADDRDecoding_Prog" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 155
+Info (12128): Elaborating entity "InstMem" for hierarchy "InstMem:u_InstMem" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 161
 Info (12128): Elaborating entity "altsyncram" for hierarchy "InstMem:u_InstMem|altsyncram:altsyncram_component" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/InstMem.v Line: 81
 Info (12130): Elaborated megafunction instantiation "InstMem:u_InstMem|altsyncram:altsyncram_component" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/InstMem.v Line: 81
 Info (12133): Instantiated megafunction "InstMem:u_InstMem|altsyncram:altsyncram_component" with the following parameter: File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/InstMem.v Line: 81
@@ -1812,31 +1991,29 @@ Info (12133): Instantiated megafunction "InstMem:u_InstMem|altsyncram:altsyncram
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_jv91.tdf
     Info (12023): Found entity 1: altsyncram_jv91 File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/db/altsyncram_jv91.tdf Line: 27
 Info (12128): Elaborating entity "altsyncram_jv91" for hierarchy "InstMem:u_InstMem|altsyncram:altsyncram_component|altsyncram_jv91:auto_generated" File: /home/lucas/intelFPGA_lite/18.1/quartus/libraries/megafunctions/altsyncram.tdf Line: 791
-Warning (113007): Byte addressed memory initialization file "Code.hex" was read in the word-addressed format File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Code.hex Line: 1
-Critical Warning (127005): Memory depth (1024) in the design file differs from memory depth (113) in the Memory Initialization File "/home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Code.hex" -- setting initial value for remaining addresses to 0 File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/InstMem.v Line: 81
-Info (12128): Elaborating entity "mux" for hierarchy "mux:u_mux_inst" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 132
-Info (12128): Elaborating entity "registerfile" for hierarchy "registerfile:u_registerfile" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 164
+Info (12128): Elaborating entity "mux" for hierarchy "mux:u_mux_inst" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 182
+Info (12128): Elaborating entity "registerfile" for hierarchy "registerfile:u_registerfile" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 214
 Warning (10240): Verilog HDL Always Construct warning at registerfile.v(21): inferring latch(es) for variable "i", which holds its previous value in one or more paths through the always construct File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/registerfile.v Line: 21
-Info (12128): Elaborating entity "control" for hierarchy "control:u_control" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 179
+Info (12128): Elaborating entity "control" for hierarchy "control:u_control" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 229
 Warning (10230): Verilog HDL assignment warning at control.v(31): truncated value with size 32 to match size of target (6) File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/control.v Line: 31
 Warning (10230): Verilog HDL assignment warning at control.v(33): truncated value with size 32 to match size of target (6) File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/control.v Line: 33
 Warning (10230): Verilog HDL assignment warning at control.v(34): truncated value with size 32 to match size of target (6) File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/control.v Line: 34
 Warning (10230): Verilog HDL assignment warning at control.v(35): truncated value with size 32 to match size of target (6) File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/control.v Line: 35
 Warning (10230): Verilog HDL assignment warning at control.v(36): truncated value with size 32 to match size of target (6) File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/control.v Line: 36
 Warning (10230): Verilog HDL assignment warning at control.v(37): truncated value with size 32 to match size of target (6) File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/control.v Line: 37
-Info (12128): Elaborating entity "extend" for hierarchy "extend:u_extend" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 187
-Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_IDEX_A" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 198
-Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_IDEX_CTRL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 201
-Info (12128): Elaborating entity "alu" for hierarchy "alu:u_alu" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 234
-Info (12128): Elaborating entity "Multiplicador" for hierarchy "Multiplicador:u_Multiplicador" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 261
+Info (12128): Elaborating entity "extend" for hierarchy "extend:u_extend" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 237
+Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_IDEX_A" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 248
+Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_IDEX_CTRL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 251
+Info (12128): Elaborating entity "alu" for hierarchy "alu:u_alu" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 284
+Info (12128): Elaborating entity "Multiplicador" for hierarchy "Multiplicador:u_Multiplicador" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 311
 Info (12128): Elaborating entity "Adder" for hierarchy "Multiplicador:u_Multiplicador|Adder:adder" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Multiplicador/Multiplicador.v Line: 26
 Info (12128): Elaborating entity "ACC" for hierarchy "Multiplicador:u_Multiplicador|ACC:acc" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Multiplicador/Multiplicador.v Line: 36
 Info (10264): Verilog HDL Case Statement information at ACC.v(14): all case item expressions in this case statement are onehot File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Multiplicador/ACC.v Line: 14
 Info (12128): Elaborating entity "CONTROL" for hierarchy "Multiplicador:u_Multiplicador|CONTROL:control" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Multiplicador/Multiplicador.v Line: 49
 Info (12128): Elaborating entity "Counter" for hierarchy "Multiplicador:u_Multiplicador|Counter:counter" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/Multiplicador/Multiplicador.v Line: 57
-Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_EXMEM_CTRL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 280
-Info (12128): Elaborating entity "ADDRDecoding" for hierarchy "ADDRDecoding:u_ADDRDecoding_Data" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 306
-Info (12128): Elaborating entity "datamemory" for hierarchy "datamemory:u_datamemory" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 314
+Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_EXMEM_CTRL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 330
+Info (12128): Elaborating entity "ADDRDecoding" for hierarchy "ADDRDecoding:u_ADDRDecoding_Data" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 354
+Info (12128): Elaborating entity "datamemory" for hierarchy "datamemory:u_datamemory" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 362
 Info (12128): Elaborating entity "altsyncram" for hierarchy "datamemory:u_datamemory|altsyncram:altsyncram_component" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/datamemory.v Line: 85
 Info (12130): Elaborated megafunction instantiation "datamemory:u_datamemory|altsyncram:altsyncram_component" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/datamemory.v Line: 85
 Info (12133): Instantiated megafunction "datamemory:u_datamemory|altsyncram:altsyncram_component" with the following parameter: File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/datamemory.v Line: 85
@@ -1858,56 +2035,125 @@ Info (12133): Instantiated megafunction "datamemory:u_datamemory|altsyncram:alts
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_28i1.tdf
     Info (12023): Found entity 1: altsyncram_28i1 File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/db/altsyncram_28i1.tdf Line: 27
 Info (12128): Elaborating entity "altsyncram_28i1" for hierarchy "datamemory:u_datamemory|altsyncram:altsyncram_component|altsyncram_28i1:auto_generated" File: /home/lucas/intelFPGA_lite/18.1/quartus/libraries/megafunctions/altsyncram.tdf Line: 791
-Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_MEMWB_CS" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 329
-Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_MEMWB_CTRL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 330
-Info (13000): Registers with preset signals will power-up high File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 78
+Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_MEMWB_CS" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 376
+Info (12128): Elaborating entity "register" for hierarchy "register:u_reg_MEMWB_CTRL" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 377
+Info (13000): Registers with preset signals will power-up high File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 128
 Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
 Info (286030): Timing-Driven Synthesis is running
 Info (17016): Found the following redundant logic cells in design
-    Info (17048): Logic cell "PC[0]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[1]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[2]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[3]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[4]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[5]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[6]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[7]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[8]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[9]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[10]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[11]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[12]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[13]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[14]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[15]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[16]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[17]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[18]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[19]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[20]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[21]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[22]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[23]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[24]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[25]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[26]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[27]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[28]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[29]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[30]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
-    Info (17048): Logic cell "PC[31]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 71
+    Info (17048): Logic cell "PC[0]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[1]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[2]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[3]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[4]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[5]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[6]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[7]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[8]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[9]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[10]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[11]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[12]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[13]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[14]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[15]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[16]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[17]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[18]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[19]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[20]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[21]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[22]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[23]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[24]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[25]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[26]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[27]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[28]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[29]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[30]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "PC[31]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 121
+    Info (17048): Logic cell "branchOffset[0]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[1]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[2]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[3]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[4]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[5]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[6]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[7]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[8]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[9]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[10]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[11]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[12]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[13]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[14]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[15]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[16]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[17]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[18]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[19]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[20]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[21]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[22]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[23]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[24]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[25]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[26]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[27]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[28]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[29]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[30]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "branchOffset[31]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 105
+    Info (17048): Logic cell "jmpAddress[0]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "branchFlag" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 107
+    Info (17048): Logic cell "jmpAddress[1]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[2]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[3]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[4]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[5]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[6]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[7]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[8]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[9]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[10]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[11]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[12]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[13]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[14]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[15]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[16]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[17]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[18]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[19]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[20]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[21]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[22]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[23]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[24]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "jmpAddress[25]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 104
+    Info (17048): Logic cell "CS_WB" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 110
+    Info (17048): Logic cell "iAddress[1]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[2]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[3]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[4]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[5]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[6]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[7]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[8]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
+    Info (17048): Logic cell "iAddress[9]" File: /home/lucas/Documents/UNIFEI/2026.2/PSDigitais/trabalho2/ELTD05A_T2/risc.v Line: 108
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 1 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 3385 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 3449 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 66 input pins
     Info (21059): Implemented 99 output pins
-    Info (21061): Implemented 3155 logic cells
+    Info (21061): Implemented 3219 logic cells
     Info (21064): Implemented 64 RAM segments
     Info (21065): Implemented 1 PLLs
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 11 warnings
-    Info: Peak virtual memory: 1094 megabytes
-    Info: Processing ended: Fri Nov 27 00:23:17 2026
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 9 warnings
+    Info: Peak virtual memory: 1098 megabytes
+    Info: Processing ended: Tue Dec  1 16:51:03 2026
     Info: Elapsed time: 00:00:26
-    Info: Total CPU time (on all processors): 00:00:55
+    Info: Total CPU time (on all processors): 00:00:56
 
 

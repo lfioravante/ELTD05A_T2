@@ -2,14 +2,60 @@
  * ============================================================================
  * UNIVERSIDADE FEDERAL DE ITAJUBA - UNIFEI
  * ELTD15 - LABORATORIO DE SISTEMAS DIGITAIS
- * TRABALHO II - PROCESSADOR RISC PIPELINED DE 5 ESTAGIOS (GRUPO 11)
+ * TRABALHO II - PROCESSADOR RISC (GRUPO 11)
  *
  * Constantes do Grupo 11:
  *   CteMemProg  = 0x0000_0000 -> BASE_PROG  = 11 * 0x0000 = 0x0000_0000
  *   CteMemDados = 0x0000_0125 -> BASE_DADOS = 11 * 0x0125 = 0x0000_0C97
  *
- * Preencher as respostas as alineas a) a g) com os valores extraidos do
- * TimeQuest Timing Analyzer apos a compilacao na FPGA Cyclone IV GX.
+ * a) A latencia da arquitetura RISC em pipeline e de 4 ciclos de
+   CLK_SYS (400 ns para periodo de 100 ns) desde a busca da instrucao ate a
+   disponibilizacao do dado em writeBack, ou 5 ciclos de CLK_SYS (500 ns)
+   ate a efetivacao da gravacao no Register File sincrono.
+	
+	b) O throughput nominal do sistema em regime permanente e de 1 instrucao por
+   ciclo de clock do sistema (1 instrucao / CLK_SYS).
+	
+	c) FPGA utilizada: Cyclone IV GX - EP4CGX150DF31C7
+	- Multiplicador (clk[1] / CLK_MUL): 272.55 MHz.
+   - Sistema (clk[0] / CLK_SYS): 48.85 MHz.
+	
+	d) FPGA utilizada: Cyclone IV GX - EP4CGX150DF31C7.
+   Como o CONTROL possui os quatro estados (S0_IDLE, S1_CHECK, S2_SHIFT e
+   S3_DONE), a multiplicacao de 16 bits leva 2N + 2 = 34 ciclos de CLK_MUL
+   dentro do estagio de execucao do sistema. Dividindo a Fmax do
+   multiplicador (272.55 MHz) por 34 ciclos, obtem-se aproximadamente
+   8.02 MHz. Como 8.02 MHz e menor que os 48.85 MHz do sistema no
+   TimeQuest, a frequencia maxima de operacao do sistema e de ~8.02 MHz.
+	
+	e) Sim, ha risco potencial de metaestabilidade sempre que sinais cruzam a
+   fronteira entre os dois dominios de clock (CLK_SYS e CLK_MUL) sem
+   sincronizacao formal. Isso ocorre porque transicoes de sinal num dominio
+   podem violar os tempos de setup e hold dos flip-flops amostrados pelo
+   outro clock (por exemplo, na ativacao/conclusao do multiplicador ou na
+   leitura do resultado/sinais de controle), levando temporariamente um
+   flip-flop a um nivel indefinido antes de resolver para 0 ou 1. Embora
+   a geracao dos clocks pela mesma PLL e a conclusao dos 34 ciclos de
+   CLK_MUL dentro do ciclo de CLK_SYS ajudem a manter a operacao coerente,
+   transferencias entre dominios distintos sem sincronizadores adequados
+   apresentam risco de metaestabilidade em hardware real.
+	
+	f) Nao e eficiente em termos de velocidade. O multiplicador sequencial de
+   16 bits (com estados S0_IDLE, S1_CHECK, S2_SHIFT e S3_DONE) exige
+   2N + 2 = 34 ciclos de CLK_MUL para completar cada multiplicacao dentro do
+   estagio de execucao do sistema. Isso obriga a reduzir a frequencia do
+   clock do sistema (CLK_SYS) — limitando-a a ~8.02 MHz em vez de
+   aproveitar os 48.85 MHz reportados para o sistema no TimeQuest —,
+   penalizando a velocidade global de execucao mesmo para instrucoes que
+   nao utilizam o multiplicador.
+	
+	g) 1. Substituir o multiplicador sequencial de 34 ciclos por multiplicador
+      combinacional / em pipeline ou bloco multiplicador dedicado da FPGA
+		2. Usar execucao multiciclo/pipelined com controle de stall/forwarding
+      para a MUL em vez de limitar o clock global do sistema pela latencia
+      total do multiplicador
+		3. Otimizar caminhos criticos combinacionais (logica de controle, desvios
+      e encaminhamento) e reduzir ciclos ociosos de controle onde possivel
  * ============================================================================
  */
 
@@ -38,7 +84,8 @@ module risc #(
     // =========================================================================
     // 1. Geracao de Relogios (PLL) e Reset Sincronizado
     // =========================================================================
-    (* keep = 1 *) wire CLK_SYS, CLK_MUL;
+    (* keep = 1 *) wire CLK_SYS;
+    (* keep = 1 *) wire CLK_MUL;
     wire locked;
     wire rst_sys = RST | ~locked;
 
@@ -51,19 +98,22 @@ module risc #(
     );
 
     // =========================================================================
-    // Sinais de realimentacao entre estagios (BNE, JMP e Write-Back)
+    // Sinais internos nomeados conforme a Figura 1b (monitorados no risc_TB)
     // =========================================================================
-    wire             jmpFlag;
-    wire [25:0]      jmpAddress;
-    wire             ex_branch_flag;
-    wire             alu_zero;
-    wire [WIDTH-1:0] ex_IMM;
-    wire             flush_ctrl;
-    wire             flush_if_cmd;
+    (* keep = 1 *) wire             jmpFlag;
+    (* keep = 1 *) wire [25:0]      jmpAddress;
+    (* keep = 1 *) wire [WIDTH-1:0] branchOffset;
+    (* keep = 1 *) wire             zeroFlag;
+    (* keep = 1 *) wire             branchFlag;
+    (* keep = 1 *) wire [9:0]       iAddress;
+    (* keep = 1 *) wire             iWE;
+    (* keep = 1 *) wire             CS_WB;
+    (* keep = 1 *) wire [WIDTH-1:0] writeBack;
 
-    (* keep = 1 *) wire [WIDTH-1:0] writeBack_data;
-    wire                            wb_reg_write;
-    wire [4:0]                      wb_dest;
+    wire       flush_ctrl;
+    wire       flush_if_cmd;
+    wire       wb_reg_write;
+    wire [4:0] wb_dest;
 
     // =========================================================================
     // 2. Estagio IF (Instruction Fetch) - InstMem sincrona absorve IF/ID
@@ -88,9 +138,9 @@ module risc #(
         .data_in      (PC_plus4),
         .jmpFlag      (jmpFlag),
         .jmpAddress   (jmpAddress),
-        .branchFlag   (ex_branch_flag),
-        .zeroFlag     (alu_zero),
-        .branchOffset (ex_IMM),
+        .branchFlag   (branchFlag),
+        .zeroFlag     (zeroFlag),
+        .branchOffset (branchOffset),
         .data_out     (PC),
         .flush_ctrl   (flush_ctrl),
         .flush_if     (flush_if_cmd)
@@ -144,7 +194,7 @@ module risc #(
     wire [WIDTH-1:0] dataOut1, dataOut2;
     wire [WIDTH-1:0] imm_ext;
 
-    wire             branchFlag;
+    wire             id_branchFlag;
     wire [1:0]       alu_op;
     wire             alu_src_b, sel_mul, reg_write, mem_write, mem_to_reg, reg_dst;
 
@@ -155,7 +205,7 @@ module risc #(
         .clk        (CLK_SYS),
         .reset      (rst_sys),
         .wr         (wb_reg_write),
-        .dataIn     (writeBack_data),
+        .dataIn     (writeBack),
         .wrAddress  (wb_dest),
         .rdAddress1 (rs),
         .rdAddress2 (rt),
@@ -167,7 +217,7 @@ module risc #(
         .inst       (INST),
         .jmpAddress (jmpAddress),
         .jmpFlag    (jmpFlag),
-        .branchFlag (branchFlag),
+        .branchFlag (id_branchFlag),
         .alu_op     (alu_op),
         .alu_src_b  (alu_src_b),
         .sel_mul    (sel_mul),
@@ -187,7 +237,7 @@ module risc #(
     );
 
     wire [4:0]  dest       = reg_dst ? rd : rt;
-    wire [12:0] id_ctrl_in = {reg_write, mem_to_reg, mem_write, branchFlag, sel_mul, alu_src_b, alu_op, dest};
+    wire [12:0] id_ctrl_in = {reg_write, mem_to_reg, mem_write, id_branchFlag, sel_mul, alu_src_b, alu_op, dest};
 
     // =========================================================================
     // Registrador de Pipeline: ID/EX (CTRL recebe limpeza sincrona flush_ctrl)
@@ -197,7 +247,7 @@ module risc #(
 
     register #(.WIDTH(WIDTH), .USE_RESET(0)) u_reg_IDEX_A    (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0),       .data_in(dataOut1),   .data_out(ex_A));
     register #(.WIDTH(WIDTH), .USE_RESET(0)) u_reg_IDEX_B    (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0),       .data_in(dataOut2),   .data_out(ex_B));
-    register #(.WIDTH(WIDTH), .USE_RESET(0)) u_reg_IDEX_IMM  (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0),       .data_in(imm_ext),    .data_out(ex_IMM));
+    register #(.WIDTH(WIDTH), .USE_RESET(0)) u_reg_IDEX_IMM  (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0),       .data_in(imm_ext),    .data_out(branchOffset));
     register #(.WIDTH(13),    .USE_RESET(1)) u_reg_IDEX_CTRL (.clk(CLK_SYS), .rst(rst_sys), .clr(flush_ctrl), .data_in(id_ctrl_in), .data_out(ex_CTRL));
 
     // =========================================================================
@@ -206,7 +256,7 @@ module risc #(
     wire       ex_reg_write  = ex_CTRL[12];
     wire       ex_mem_to_reg = ex_CTRL[11];
     wire       ex_mem_write  = ex_CTRL[10];
-    assign     ex_branch_flag = ex_CTRL[9];
+    assign     branchFlag    = ex_CTRL[9];
     wire       ex_sel_mul    = ex_CTRL[8];
     wire       ex_alu_src_b  = ex_CTRL[7];
     wire [1:0] ex_alu_op     = ex_CTRL[6:5];
@@ -220,7 +270,7 @@ module risc #(
 
     mux #(.WIDTH(WIDTH)) u_mux_alu_b (
         .data_in_1 (ex_B),
-        .data_in_2 (ex_IMM),
+        .data_in_2 (branchOffset),
         .sel       (ex_alu_src_b),
         .data_out  (alu_in_b)
     );
@@ -230,7 +280,7 @@ module risc #(
         .data_in_2 (alu_in_b),
         .bits_sel  (ex_alu_op),
         .data_out  (alu_out),
-        .zero      (alu_zero)
+        .zero      (zeroFlag)
     );
 
     // Geracao de pulso St de 1 ciclo de CLK_MUL por ciclo de CLK_SYS com MUL ativo
@@ -280,15 +330,13 @@ module risc #(
     register #(.WIDTH(8),     .USE_RESET(1)) u_reg_EXMEM_CTRL (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0), .data_in(ex_ctrl_out), .data_out(mem_CTRL));
 
     // =========================================================================
-    // 5. Estagio MEM (Memory Access) - datamemory sincrona absorve registo M
+    // 5. Estagio MEM (Memory Access) - datamemory sincrona absorve registro M
     // =========================================================================
     wire       mem_reg_write  = mem_CTRL[7];
     wire       mem_mem_to_reg = mem_CTRL[6];
     wire       mem_mem_write  = mem_CTRL[5];
     wire [4:0] mem_dest       = mem_CTRL[4:0];
 
-    wire [9:0]       data_iAddress;
-    wire             data_iWE;
     wire [WIDTH-1:0] datamem_q;
 
     assign ADDR           = mem_D;
@@ -301,15 +349,15 @@ module risc #(
         .ADDR     (mem_D),
         .WE       (mem_mem_write),
         .CS       (CS),
-        .iAddress (data_iAddress),
-        .iWE      (data_iWE)
+        .iAddress (iAddress),
+        .iWE      (iWE)
     );
 
     datamemory u_datamemory (
-        .address (data_iAddress),
+        .address (iAddress),
         .clock   (CLK_SYS),
         .data    (mem_B),
-        .wren    (data_iWE),
+        .wren    (iWE),
         .q       (datamem_q)
     );
 
@@ -322,11 +370,10 @@ module risc #(
     wire [WIDTH-1:0] wb_M;
     wire [6:0]       wb_CTRL;
     wire [WIDTH-1:0] wb_ext_data;
-    wire             wb_CS;
 
     register #(.WIDTH(WIDTH), .USE_RESET(0)) u_reg_MEMWB_D    (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0), .data_in(mem_D),         .data_out(wb_D));
     register #(.WIDTH(WIDTH), .USE_RESET(0)) u_reg_MEMWB_EXT  (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0), .data_in(Data_BUS_READ), .data_out(wb_ext_data));
-    register #(.WIDTH(1),     .USE_RESET(1)) u_reg_MEMWB_CS   (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0), .data_in(CS),            .data_out(wb_CS));
+    register #(.WIDTH(1),     .USE_RESET(1)) u_reg_MEMWB_CS   (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0), .data_in(CS),            .data_out(CS_WB));
     register #(.WIDTH(7),     .USE_RESET(1)) u_reg_MEMWB_CTRL (.clk(CLK_SYS), .rst(rst_sys), .clr(1'b0), .data_in(mem_ctrl_out),  .data_out(wb_CTRL));
 
     // =========================================================================
@@ -339,7 +386,7 @@ module risc #(
     mux #(.WIDTH(WIDTH)) u_mux_mem (
         .data_in_1 (wb_ext_data),
         .data_in_2 (datamem_q),
-        .sel       (wb_CS),
+        .sel       (CS_WB),
         .data_out  (wb_M)
     );
 
@@ -347,7 +394,7 @@ module risc #(
         .data_in_1 (wb_D),
         .data_in_2 (wb_M),
         .sel       (wb_mem_to_reg),
-        .data_out  (writeBack_data)
+        .data_out  (writeBack)
     );
 
 endmodule
